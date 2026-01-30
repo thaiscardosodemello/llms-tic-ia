@@ -106,7 +106,7 @@ python modulo_02_introducao_ao_langchain/main.py
 
 ---
 
-## Para quem vai desenvolver ou manter o projeto
+## Para quem vai desenvolver
 
 <details>
 <summary><strong>4. Instalando as dependências do projeto</strong></summary>
@@ -164,5 +164,5 @@ LLMS-TIC-IA/
 
 ## Créditos
 
-Explicação original do conteúdo didático: [**Lucas Vinhas**](https://github.com/lcsvinhas). <br>
+Explicação do conteúdo didático: [**Lucas Vinhas**](https://github.com/lcsvinhas). <br>
 Implementação prática, organização do projeto e adaptações por **Thais**.
