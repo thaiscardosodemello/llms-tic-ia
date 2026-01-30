@@ -1,0 +1,33 @@
+# ===== Variáveis de ambiente =====
+.env
+.env.*
+!.env.example
+
+# ===== Ambientes virtuais =====
+.venv/
+venv/
+env/
+
+# ===== Cache Python =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== Build / distribuição =====
+build/
+dist/
+*.egg-info/
+
+# ===== IDEs =====
+.vscode/
+.idea/
+
+# ===== Sistemas operacionais =====
+.DS_Store
+Thumbs.db
+
+# ===== Dados gerados / RAG =====
+chroma/
+chromadb/
+*.sqlite3
+data/processed/
